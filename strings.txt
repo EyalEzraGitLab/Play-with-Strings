@@ -3,7 +3,7 @@
 int main(void)
 {
 	int c;
-	c=97;
+	c='a';
 	printf("Print a number %d\n", c+1);
 	printf("Print a string %c\n", c+1);
 	return 0;
